@@ -2,6 +2,12 @@
 
 Research question: Does current Asian-session realised variance add information about subsequent London realised variance beyond a HAR-style volatility baseline?
 
+## Astra 6.3
+
+[Read the intraday strategy search and inspect the simulated trades](astra-6.3/README.md) · 15 December 2026
+
+Neither London rule selected on 2016–21 made money in 2022–23. A New York breakout earned $364.99 for a fixed one-ounce position across 276 simulated trades, with 94.3% of the gain in the last two years. It emerged after comparing 1,222 rules. None met all the criteria. The final holdout remains unopened.
+
 ## Final status of the current research phase - 21 October 2026
 
 The current exploratory, methodology and feasibility phase is complete as a documented research project. Independent empirical confirmation remains unresolved. This editorial conclusion summarises existing published evidence; it does not register a new study, change acceptance rules, rerun analysis or establish a profitable trading strategy.
